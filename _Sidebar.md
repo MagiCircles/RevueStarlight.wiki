@@ -1,1 +1,1 @@
-todo
+[[Privacy policy]]
