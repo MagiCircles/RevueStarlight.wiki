@@ -38,8 +38,8 @@ your device/account.
 ## How to Bind an A-team Account
 
 1.  Once you've gotten to a point in the game where you can access the
-    Settings of the game (refer to [Game
-    Translations](Game_Translations "wikilink") if you need help), click
+    Settings of the game (refer to [[Game
+    Translations]] if you need help), click
     the 'Data Transfer' button.
 2.  Click the first button on the left in the popup modal. (Create
     A-team account). This should pop up your phone browser and follow
@@ -67,10 +67,10 @@ your device/account.
 ![HowToPlay\_Battle01.png](HowToPlay_Battle01.png
 "HowToPlay_Battle01.png")
 The game starts with having [Seisho Music
-Academy](Seisho_Music_Academy "wikilink") win against [Seekfelt Music
-Institute](Seekfelt_Music_Institute "wikilink"). In here you see the
+Academy](https://starlight.academy/school/1/Seisho-Music-Academy-99th-Class/) win against [Siegfeld Music
+Institute](https://starlight.academy/school/2/Siegfeld-Institute-of-Music/). In here you see the
 game's ACT Panels. The numbers on the upper right of each ACT Panel is
-that character's panel's [ACT Point (AP)](ACT_Point "wikilink"). You may
+that character's panel's ACT Point (AP). You may
 use up to 6 AP per turn. You may start the battle at any time. You don't
 have to max out your AP per turn. This is a strategy to save up a
 character's panel for later turns. The turn will begin from the shorter
@@ -113,8 +113,8 @@ Revue' by tapping the Climax Button.
 
 ![HowToPlay\_finishact\_selection.png](HowToPlay_finishact_selection.png
 "HowToPlay_finishact_selection.png") Finally, if two or more characters
-chained during the [Climax Revue](Climax_Revue "wikilink"), you may
-perform a [Finish Act](Finish_Act "wikilink"). The element of the Finish
+chained during the Climax Revue, you may
+perform a Finish Act. The element of the Finish
 Act (upper right circle) depends on which element was used to start the
 Climax Revue.
 
