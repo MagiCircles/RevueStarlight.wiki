@@ -4,7 +4,7 @@
 
 ### Relive
 
-[[Beginner's guide]]
+[[Get started with Relive]]
 
 ### Starlight Academy
 
